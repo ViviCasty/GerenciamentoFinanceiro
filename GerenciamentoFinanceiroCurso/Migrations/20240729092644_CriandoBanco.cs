@@ -2,7 +2,7 @@
 
 #nullable disable
 
-namespace GerenciamentoFinanceiroCurso.Migrations
+namespace GerenciamentoFinanceiro.Migrations
 {
     /// <inheritdoc />
     public partial class CriandoBanco : Migration

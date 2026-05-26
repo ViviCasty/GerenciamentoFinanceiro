@@ -1,10 +1,10 @@
-using GerenciamentoFinanceiroCurso.Data;
-using GerenciamentoFinanceiroCurso.Models;
+using GerenciamentoFinanceiro.Data;
+using GerenciamentoFinanceiro.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using System.Diagnostics;
 
-namespace GerenciamentoFinanceiroCurso.Controllers
+namespace GerenciamentoFinanceiro.Controllers
 {
     public class HomeController : Controller
     {

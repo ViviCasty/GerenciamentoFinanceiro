@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace GerenciamentoFinanceiroCurso.Models
+namespace GerenciamentoFinanceiro.Models
 {
     public class Categoria
     {

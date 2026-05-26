@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc.ModelBinding.Validation;
 using System.ComponentModel.DataAnnotations;
 
-namespace GerenciamentoFinanceiroCurso.Models
+namespace GerenciamentoFinanceiro.Models
 {
     public class Financeiro
     {

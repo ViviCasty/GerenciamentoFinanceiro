@@ -1,4 +1,4 @@
-﻿namespace GerenciamentoFinanceiroCurso.Models
+﻿namespace GerenciamentoFinanceiro.Models
 {
     public class Transacao
     {

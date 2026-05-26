@@ -1,7 +1,7 @@
-﻿using GerenciamentoFinanceiroCurso.Models;
+﻿using GerenciamentoFinanceiro.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace GerenciamentoFinanceiroCurso.Data
+namespace GerenciamentoFinanceiro.Data
 {
     public class AppDbContext : DbContext
     {
